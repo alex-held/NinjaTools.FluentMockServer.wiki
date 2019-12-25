@@ -1,7 +1,5 @@
 **Getting Started**
 * [[Installation]]
-* [[Setup Guide]]
-* [[Docker]]
 * [[FAQ]]
 
 
