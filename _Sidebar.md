@@ -5,8 +5,8 @@
 
 ---
 
-**Additional Configuration**
-* [[AppData Directory]]
+**Misc**
+* [[Contact]]
 
 ---
 
